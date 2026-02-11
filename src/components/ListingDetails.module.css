@@ -1,0 +1,177 @@
+.detailsContainer {
+    font-family: 'Inter', sans-serif;
+    color: #222222;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 3rem;
+}
+
+.hostSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 2rem;
+}
+
+.hostTitle {
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.listingStats {
+    font-size: 1rem;
+    color: #222222;
+}
+
+.hostAvatar {
+    width: 56px;
+    height: 56px;
+    background: #222222;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.sectionTitle {
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #222222;
+    margin-bottom: 2rem;
+}
+
+.amenitiesGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.amenityItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1rem;
+}
+
+.amenityIcon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    color: #222222;
+}
+
+.showAllBtn {
+    background: white;
+    border: 1px solid #222222;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.showAllBtn:hover {
+    background: #f7f7f7;
+}
+
+/* Modal Styles */
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+}
+
+.modalContent {
+    background: white;
+    width: 100%;
+    max-width: 780px;
+    max-height: 90vh;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.modalHeader {
+    padding: 1.5rem;
+    border-bottom: 1px solid #ebebeb;
+    display: flex;
+    align-items: center;
+}
+
+.closeBtn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.closeBtn:hover {
+    background: #f7f7f7;
+}
+
+.modalBody {
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+.categoryGroup {
+    margin-bottom: 2rem;
+}
+
+.categoryTitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+}
+
+.categoryList {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .categoryList {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.modalAmenity {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #ebebeb;
+}
+
+.modalAmenity:last-child {
+    border-bottom: none;
+}

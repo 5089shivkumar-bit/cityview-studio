@@ -1,0 +1,50 @@
+.navbar {
+    background: white;
+    padding: 0 1.5rem;
+    border-bottom: 1px solid #ebebeb;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+.container {
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.logoContainer:hover {
+    opacity: 0.9;
+}
+
+.logoWrapper {
+    position: relative;
+    width: 240px;
+    height: 72px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: 80px;
+        padding: 0 1rem;
+    }
+
+    .logoWrapper {
+        width: 186px;
+        height: 56px;
+    }
+}

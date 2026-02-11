@@ -1,0 +1,108 @@
+.container {
+    width: 100%;
+}
+
+.airbnbGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, 200px);
+    gap: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (min-width: 768px) {
+    .airbnbGrid {
+        grid-template-columns: 2fr 1fr 1fr;
+        grid-template-rows: 250px 250px;
+    }
+}
+
+.gridItem {
+    position: relative;
+    cursor: pointer;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+.mainImage {
+    grid-row: span 2;
+    grid-column: span 1;
+}
+
+@media (min-width: 768px) {
+    .mainImage {
+        grid-column: span 1;
+        grid-row: span 2;
+    }
+}
+
+.image {
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+
+.hoverOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.3s ease;
+}
+
+.gridItem:hover .hoverOverlay {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.showAllButton {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    background: white;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 7px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    transition: transform 0.1s ease;
+}
+
+.showAllButton:active {
+    transform: scale(0.96);
+}
+
+.imageBox {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.videoThumbnail {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.playIconBox {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.playIconBox svg {
+    filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 768px) {
+    .imageBox {
+        height: 50vh;
+    }
+}
